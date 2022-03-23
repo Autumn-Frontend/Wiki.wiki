@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki!
+# フロントカリキュラム用Wikiです。
